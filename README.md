@@ -118,6 +118,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [OttoOps/opendyv](https://github.com/OttoOps/opendyv) | 18 | Rust | Cross-platform native Rust client for OpenAI Skydive (Linux Wayland/X11, Windows, macOS). |
 | [UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive) | 13 | Swift | 🔥 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit. Use on-device speech or text for screen guidance and interruptible actions with OpenRouter. |
 | [wr-web/openskydive](https://github.com/wr-web/openskydive) | 12 | Python | Open-source real-time computer-use agent for the desktop — an open alternative to OpenAI Skydive. Live screen + voice, streaming actions, two-tier safety, virtual demo, and an o… |
+| [byte271/BlinkDive](https://github.com/byte271/BlinkDive) | 10 | Swift | A native macOS menu bar agent for typed and spoken commands. Preview clicks, run sequences and verify results in the front window. |
 | [mikilezen/arsidesk](https://github.com/mikilezen/arsidesk) | 8 | Python | Open-source AI computer-use agent A Windows alternative to OpenAI's Skydive. |
 | [47thtechcorner/RayCodes_Freefall_Agent](https://github.com/47thtechcorner/RayCodes_Freefall_Agent) | 8 | HTML | Freefall GitHub:  OpenAI Skydive Clone Runs 736ms Two-Brain AI + MCP! Local Ollama & Windows PR #62 guide. |
 | [terencela/spacedive](https://github.com/terencela/spacedive) | 7 | Python | Open-source Skydive. Say the task, your Mac does it, in any app, with any model. Nothing risky without your OK. |
